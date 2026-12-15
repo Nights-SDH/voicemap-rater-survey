@@ -4,7 +4,7 @@ window.VM_CONFIG = {
   STUDY_ID: "voicemap-rater-2026-12",
 
   /* Google Apps Script 웹 앱 주소(…/exec). 비워 두면 제출 대신 응답 파일 내려받기만 보인다. */
-  ENDPOINT_URL: "",
+  ENDPOINT_URL: "https://script.google.com/macros/s/AKfycbxaZAy6_ld9iClrnq_ZIyrPXvFgccKNW-Aps0xgGCh7bOZ1J0CPws-DAWi4tlza-01J/exec",
 
   /* 설문 자료 목록(tools/build_stimuli.py가 만든다) */
   MANIFEST_URL: "stimuli/manifest.json",
