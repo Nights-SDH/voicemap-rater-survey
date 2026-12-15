@@ -1,0 +1,8 @@
+# 조건 키(어느 클립이 어느 도구인지)는 절대 올리지 않는다. 올리면 블라인드가 깨진다.
+private/
+*key*.json
+!stimuli/manifest.json
+# 내려받은 응답, 분석 산출물
+responses/
+*.csv
+__pycache__/

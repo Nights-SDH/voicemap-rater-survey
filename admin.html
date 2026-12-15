@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>평가자 설문 관리자</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap wide">
+    <div class="topbar"><div class="brand">VoiceMap 평가자 설문 · 관리자</div><div class="small muted" id="loaded-info"></div></div>
+
+    <section class="card">
+      <h2>자료 불러오기</h2>
+      <div class="row">
+        <label class="field"><span>Apps Script 웹 앱 주소</span><input type="text" id="endpoint" placeholder="https://script.google.com/macros/s/…/exec"></label>
+        <label class="field" style="max-width:260px"><span>관리자 토큰</span><input type="password" id="token" placeholder="ADMIN_TOKEN"></label>
+        <button class="btn primary" id="fetch" type="button">응답 불러오기</button>
+      </div>
+      <div class="row" style="margin-top:14px">
+        <label class="field"><span>응답 파일(평가자가 내려받은 .json, 여러 개 가능)</span><input type="file" id="files" accept=".json,application/json" multiple></label>
+        <label class="field"><span>조건 키(key.json, 비공개 파일)</span><input type="file" id="keyfile" accept=".json,application/json"></label>
+      </div>
+      <p class="small muted" style="margin-top:10px">토큰과 조건 키는 이 브라우저 안에서만 쓰며 어디에도 올리지 않습니다. 조건 키는 사이트 폴더 밖(<span class="mono">rater-survey_private/key.json</span>)에 두는 비공개 파일입니다.</p>
+      <div id="load-msg"></div>
+    </section>
+
+    <div id="out"></div>
+  </div>
+  <script src="js/config.js"></script>
+  <script src="js/stats.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

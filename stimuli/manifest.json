@@ -1,0 +1,563 @@
+{
+  "version": "20261215-0826-26a4d8fd",
+  "created": "2026-12-15T08:26:37Z",
+  "demo": true,
+  "study_version": "2026-12-15.short6",
+  "characters": {
+    "B2": {
+      "name": "강두석",
+      "age": "50대",
+      "occupation": "성문 옆 대장간 주인",
+      "personality": [
+        "삼십 년 넘게 쇠를 두드려 온 장인이다.",
+        "무뚝뚝하고 말이 짧지만, 정직한 손님에게는 너그럽다.",
+        "제자를 엄하게 가르치지만 칭찬할 때는 아끼지 않는다."
+      ],
+      "line": "칼은 손이 아니라 어깨로 쥐는 거다. 다시 잡아 봐.",
+      "gender": "male"
+    },
+    "B3": {
+      "name": "마로",
+      "age": "30대 후반",
+      "occupation": "떠돌이 상인",
+      "personality": [
+        "능청스럽고 말솜씨가 좋다.",
+        "웃는 얼굴로 흥정하지만 손해 보는 장사는 하지 않는다."
+      ],
+      "line": "이 값에 이런 물건은 어디서도 못 구합니다, 손님.",
+      "gender": "male"
+    }
+  },
+  "axes": {
+    "x": {
+      "name": "음높이·무게감",
+      "lo": "가볍고 높은",
+      "hi": "묵직하고 낮은",
+      "question": "두 목소리 중 어느 쪽이 더 묵직하고 낮습니까?"
+    },
+    "y": {
+      "name": "질감",
+      "lo": "부드럽고 매끈한",
+      "hi": "거칠고 허스키한",
+      "question": "두 목소리 중 어느 쪽이 더 거칠고 허스키합니까?"
+    }
+  },
+  "soundcheck": "audio/soundcheck.wav",
+  "fit": [
+    {
+      "id": "f01",
+      "character": "B3",
+      "audio": "audio/fit/f01.wav"
+    },
+    {
+      "id": "f02",
+      "character": "B3",
+      "audio": "audio/fit/f02.wav"
+    },
+    {
+      "id": "f03",
+      "character": "B2",
+      "audio": "audio/fit/f03.wav"
+    },
+    {
+      "id": "f04",
+      "character": "B3",
+      "audio": "audio/fit/f04.wav"
+    },
+    {
+      "id": "f05",
+      "character": "B3",
+      "audio": "audio/fit/f05.wav"
+    },
+    {
+      "id": "f06",
+      "character": "B2",
+      "audio": "audio/fit/f06.wav"
+    },
+    {
+      "id": "f07",
+      "character": "B3",
+      "audio": "audio/fit/f07.wav"
+    },
+    {
+      "id": "f08",
+      "character": "B2",
+      "audio": "audio/fit/f08.wav"
+    },
+    {
+      "id": "f09",
+      "character": "B2",
+      "audio": "audio/fit/f09.wav"
+    },
+    {
+      "id": "f10",
+      "character": "B2",
+      "audio": "audio/fit/f10.wav"
+    },
+    {
+      "id": "f11",
+      "character": "B2",
+      "audio": "audio/fit/f11.wav"
+    },
+    {
+      "id": "f12",
+      "character": "B2",
+      "audio": "audio/fit/f12.wav"
+    },
+    {
+      "id": "f13",
+      "character": "B3",
+      "audio": "audio/fit/f13.wav"
+    },
+    {
+      "id": "f14",
+      "character": "B3",
+      "audio": "audio/fit/f14.wav"
+    },
+    {
+      "id": "f15",
+      "character": "B3",
+      "audio": "audio/fit/f15.wav"
+    },
+    {
+      "id": "f16",
+      "character": "B2",
+      "audio": "audio/fit/f16.wav"
+    }
+  ],
+  "axis": [
+    {
+      "id": "a01",
+      "axis": "y",
+      "audio": [
+        "audio/axis/a01_1.wav",
+        "audio/axis/a01_2.wav"
+      ]
+    },
+    {
+      "id": "a02",
+      "axis": "x",
+      "audio": [
+        "audio/axis/a02_1.wav",
+        "audio/axis/a02_2.wav"
+      ]
+    },
+    {
+      "id": "a03",
+      "axis": "y",
+      "audio": [
+        "audio/axis/a03_1.wav",
+        "audio/axis/a03_2.wav"
+      ]
+    },
+    {
+      "id": "a04",
+      "axis": "y",
+      "audio": [
+        "audio/axis/a04_1.wav",
+        "audio/axis/a04_2.wav"
+      ]
+    },
+    {
+      "id": "a05",
+      "axis": "y",
+      "audio": [
+        "audio/axis/a05_1.wav",
+        "audio/axis/a05_2.wav"
+      ]
+    },
+    {
+      "id": "a06",
+      "axis": "x",
+      "audio": [
+        "audio/axis/a06_1.wav",
+        "audio/axis/a06_2.wav"
+      ]
+    },
+    {
+      "id": "a07",
+      "axis": "x",
+      "audio": [
+        "audio/axis/a07_1.wav",
+        "audio/axis/a07_2.wav"
+      ]
+    },
+    {
+      "id": "a08",
+      "axis": "x",
+      "audio": [
+        "audio/axis/a08_1.wav",
+        "audio/axis/a08_2.wav"
+      ]
+    },
+    {
+      "id": "a09",
+      "axis": "x",
+      "audio": [
+        "audio/axis/a09_1.wav",
+        "audio/axis/a09_2.wav"
+      ]
+    },
+    {
+      "id": "a10",
+      "axis": "y",
+      "audio": [
+        "audio/axis/a10_1.wav",
+        "audio/axis/a10_2.wav"
+      ]
+    },
+    {
+      "id": "a11",
+      "axis": "x",
+      "audio": [
+        "audio/axis/a11_1.wav",
+        "audio/axis/a11_2.wav"
+      ]
+    },
+    {
+      "id": "a12",
+      "axis": "y",
+      "audio": [
+        "audio/axis/a12_1.wav",
+        "audio/axis/a12_2.wav"
+      ]
+    }
+  ],
+  "demo_key": {
+    "fit": {
+      "f01": {
+        "participant_id": "P02",
+        "session_id": "s_demo000000000002",
+        "group": "G2",
+        "condition": "baseline",
+        "stimulus": "B3",
+        "task_id": "b2_brief",
+        "block": 2,
+        "voice_kind": "candidate",
+        "voice_id": "c3",
+        "reason": "confirm",
+        "elapsed_s": 170.9
+      },
+      "f02": {
+        "participant_id": "P08",
+        "session_id": "s_demo000000000008",
+        "group": "G4",
+        "condition": "map",
+        "stimulus": "B3",
+        "task_id": "b2_brief",
+        "block": 2,
+        "voice_kind": "candidate",
+        "voice_id": "c3",
+        "reason": "confirm",
+        "elapsed_s": 134.2
+      },
+      "f03": {
+        "participant_id": "P04",
+        "session_id": "s_demo000000000004",
+        "group": "G4",
+        "condition": "baseline",
+        "stimulus": "B2",
+        "task_id": "b1_brief",
+        "block": 1,
+        "voice_kind": "candidate",
+        "voice_id": "c3",
+        "reason": "confirm",
+        "elapsed_s": 186.8
+      },
+      "f04": {
+        "participant_id": "P03",
+        "session_id": "s_demo000000000003",
+        "group": "G3",
+        "condition": "baseline",
+        "stimulus": "B3",
+        "task_id": "b1_brief",
+        "block": 1,
+        "voice_kind": "candidate",
+        "voice_id": "c3",
+        "reason": "confirm",
+        "elapsed_s": 146.8
+      },
+      "f05": {
+        "participant_id": "P01",
+        "session_id": "s_demo000000000001",
+        "group": "G1",
+        "condition": "map",
+        "stimulus": "B3",
+        "task_id": "b1_brief",
+        "block": 1,
+        "voice_kind": "blend",
+        "voice_id": "e12",
+        "reason": "confirm",
+        "elapsed_s": 125.8
+      },
+      "f06": {
+        "participant_id": "P07",
+        "session_id": "s_demo000000000007",
+        "group": "G3",
+        "condition": "map",
+        "stimulus": "B2",
+        "task_id": "b2_brief",
+        "block": 2,
+        "voice_kind": "candidate",
+        "voice_id": "c3",
+        "reason": "confirm",
+        "elapsed_s": 129.8
+      },
+      "f07": {
+        "participant_id": "P06",
+        "session_id": "s_demo000000000006",
+        "group": "G2",
+        "condition": "baseline",
+        "stimulus": "B3",
+        "task_id": "b2_brief",
+        "block": 2,
+        "voice_kind": "candidate",
+        "voice_id": "c3",
+        "reason": "confirm",
+        "elapsed_s": 157.7
+      },
+      "f08": {
+        "participant_id": "P08",
+        "session_id": "s_demo000000000008",
+        "group": "G4",
+        "condition": "baseline",
+        "stimulus": "B2",
+        "task_id": "b1_brief",
+        "block": 1,
+        "voice_kind": "candidate",
+        "voice_id": "c3",
+        "reason": "confirm",
+        "elapsed_s": 161.2
+      },
+      "f09": {
+        "participant_id": "P01",
+        "session_id": "s_demo000000000001",
+        "group": "G1",
+        "condition": "baseline",
+        "stimulus": "B2",
+        "task_id": "b2_brief",
+        "block": 2,
+        "voice_kind": "candidate",
+        "voice_id": "c3",
+        "reason": "confirm",
+        "elapsed_s": 189.9
+      },
+      "f10": {
+        "participant_id": "P02",
+        "session_id": "s_demo000000000002",
+        "group": "G2",
+        "condition": "map",
+        "stimulus": "B2",
+        "task_id": "b1_brief",
+        "block": 1,
+        "voice_kind": "candidate",
+        "voice_id": "c3",
+        "reason": "confirm",
+        "elapsed_s": 172.0
+      },
+      "f11": {
+        "participant_id": "P05",
+        "session_id": "s_demo000000000005",
+        "group": "G1",
+        "condition": "baseline",
+        "stimulus": "B2",
+        "task_id": "b2_brief",
+        "block": 2,
+        "voice_kind": "candidate",
+        "voice_id": "c3",
+        "reason": "confirm",
+        "elapsed_s": 131.7
+      },
+      "f12": {
+        "participant_id": "P06",
+        "session_id": "s_demo000000000006",
+        "group": "G2",
+        "condition": "map",
+        "stimulus": "B2",
+        "task_id": "b1_brief",
+        "block": 1,
+        "voice_kind": "blend",
+        "voice_id": "e12",
+        "reason": "confirm",
+        "elapsed_s": 144.7
+      },
+      "f13": {
+        "participant_id": "P04",
+        "session_id": "s_demo000000000004",
+        "group": "G4",
+        "condition": "map",
+        "stimulus": "B3",
+        "task_id": "b2_brief",
+        "block": 2,
+        "voice_kind": "blend",
+        "voice_id": "e12",
+        "reason": "confirm",
+        "elapsed_s": 134.1
+      },
+      "f14": {
+        "participant_id": "P05",
+        "session_id": "s_demo000000000005",
+        "group": "G1",
+        "condition": "map",
+        "stimulus": "B3",
+        "task_id": "b1_brief",
+        "block": 1,
+        "voice_kind": "candidate",
+        "voice_id": "c3",
+        "reason": "confirm",
+        "elapsed_s": 132.4
+      },
+      "f15": {
+        "participant_id": "P07",
+        "session_id": "s_demo000000000007",
+        "group": "G3",
+        "condition": "baseline",
+        "stimulus": "B3",
+        "task_id": "b1_brief",
+        "block": 1,
+        "voice_kind": "candidate",
+        "voice_id": "c3",
+        "reason": "confirm",
+        "elapsed_s": 156.0
+      },
+      "f16": {
+        "participant_id": "P03",
+        "session_id": "s_demo000000000003",
+        "group": "G3",
+        "condition": "map",
+        "stimulus": "B2",
+        "task_id": "b2_brief",
+        "block": 2,
+        "voice_kind": "blend",
+        "voice_id": "e12",
+        "reason": "confirm",
+        "elapsed_s": 190.3
+      }
+    },
+    "axis": {
+      "a01": {
+        "axis": "y",
+        "hi": 0,
+        "session_id": "s_demo0000000000ff",
+        "source_id": "c3",
+        "description": "차분하고 부드러운 40대 남자 목소리",
+        "steps": 2,
+        "lo_voice": "e20",
+        "hi_voice": "e21"
+      },
+      "a02": {
+        "axis": "x",
+        "hi": 0,
+        "session_id": "s_demo0000000000ff",
+        "source_id": "c5",
+        "description": "밝고 맑은 10대 후반 남자 목소리",
+        "steps": 2,
+        "lo_voice": "e34",
+        "hi_voice": "e39"
+      },
+      "a03": {
+        "axis": "y",
+        "hi": 1,
+        "session_id": "s_demo0000000000ff",
+        "source_id": "c1",
+        "description": "가늘고 높은 20대 남자 목소리",
+        "steps": 2,
+        "lo_voice": "e4",
+        "hi_voice": "e5"
+      },
+      "a04": {
+        "axis": "y",
+        "hi": 1,
+        "session_id": "s_demo0000000000ff",
+        "source_id": "c2",
+        "description": "아주 낮고 거친 60대 남자 목소리",
+        "steps": 2,
+        "lo_voice": "e12",
+        "hi_voice": "e13"
+      },
+      "a05": {
+        "axis": "y",
+        "hi": 1,
+        "session_id": "s_demo0000000000ff",
+        "source_id": "c4",
+        "description": "허스키하고 낮은 30대 남자 목소리",
+        "steps": 2,
+        "lo_voice": "e28",
+        "hi_voice": "e29"
+      },
+      "a06": {
+        "axis": "x",
+        "hi": 0,
+        "session_id": "s_demo0000000000ff",
+        "source_id": "c2",
+        "description": "아주 낮고 거친 60대 남자 목소리",
+        "steps": 2,
+        "lo_voice": "e10",
+        "hi_voice": "e15"
+      },
+      "a07": {
+        "axis": "x",
+        "hi": 0,
+        "session_id": "s_demo0000000000ff",
+        "source_id": "c6",
+        "description": "굵고 탁한 50대 남자 목소리",
+        "steps": 2,
+        "lo_voice": "e42",
+        "hi_voice": "e47"
+      },
+      "a08": {
+        "axis": "x",
+        "hi": 1,
+        "session_id": "s_demo0000000000ff",
+        "source_id": "c3",
+        "description": "차분하고 부드러운 40대 남자 목소리",
+        "steps": 2,
+        "lo_voice": "e18",
+        "hi_voice": "e23"
+      },
+      "a09": {
+        "axis": "x",
+        "hi": 1,
+        "session_id": "s_demo0000000000ff",
+        "source_id": "c1",
+        "description": "가늘고 높은 20대 남자 목소리",
+        "steps": 2,
+        "lo_voice": "e2",
+        "hi_voice": "e7"
+      },
+      "a10": {
+        "axis": "y",
+        "hi": 0,
+        "session_id": "s_demo0000000000ff",
+        "source_id": "c5",
+        "description": "밝고 맑은 10대 후반 남자 목소리",
+        "steps": 2,
+        "lo_voice": "e36",
+        "hi_voice": "e37"
+      },
+      "a11": {
+        "axis": "x",
+        "hi": 0,
+        "session_id": "s_demo0000000000ff",
+        "source_id": "c4",
+        "description": "허스키하고 낮은 30대 남자 목소리",
+        "steps": 2,
+        "lo_voice": "e26",
+        "hi_voice": "e31"
+      },
+      "a12": {
+        "axis": "y",
+        "hi": 1,
+        "session_id": "s_demo0000000000ff",
+        "source_id": "c6",
+        "description": "굵고 탁한 50대 남자 목소리",
+        "steps": 2,
+        "lo_voice": "e44",
+        "hi_voice": "e45"
+      }
+    },
+    "manifest_version": "20261215-0826-26a4d8fd",
+    "created": "2026-12-15T08:26:37Z",
+    "sessions_dir": "/tmp/demo_sessions"
+  }
+}
